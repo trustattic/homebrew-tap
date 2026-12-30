@@ -5,21 +5,21 @@
 class TrustatticCli < Formula
   desc "Command-line client for the TrustAttic Platform API"
   homepage "https://github.com/trustattic/trustattic-cli"
-  version "1.3.0"
+  version "1.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/trustattic/trustattic-cli/releases/download/v1.3.0/trustattic_darwin_amd64.tar.gz"
-      sha256 "95c5d928cb1fe897f6c6b3988e7de3a17c92ad01946545f1848e51477133f6cd"
+      url "https://github.com/trustattic/trustattic-cli/releases/download/v1.4.0/trustattic_darwin_amd64.tar.gz"
+      sha256 "defa11bb2cc40a7088918d13431a2fa54b6e160cafa88180a6dc9cf1fa2f2fb4"
 
       define_method(:install) do
         bin.install "trustattic"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/trustattic/trustattic-cli/releases/download/v1.3.0/trustattic_darwin_arm64.tar.gz"
-      sha256 "d3febae1c7c0dad5efe1fc9dbcbf35e6107200026aa55bea232875e280160c51"
+      url "https://github.com/trustattic/trustattic-cli/releases/download/v1.4.0/trustattic_darwin_arm64.tar.gz"
+      sha256 "a277912f202750da78c03ca9bf5872c8ca780b4be0c29bf41befa2114ba22ecd"
 
       define_method(:install) do
         bin.install "trustattic"
@@ -29,15 +29,15 @@ class TrustatticCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/trustattic/trustattic-cli/releases/download/v1.3.0/trustattic_linux_amd64.tar.gz"
-      sha256 "81f891606c4f79917f93b95f8553982761a3462c1cbca900b53c1baa981f9982"
+      url "https://github.com/trustattic/trustattic-cli/releases/download/v1.4.0/trustattic_linux_amd64.tar.gz"
+      sha256 "0d035c5025fd77d622390b692d9ab80f6623447d711616cdb9cda924b0c1c2e7"
       define_method(:install) do
         bin.install "trustattic"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/trustattic/trustattic-cli/releases/download/v1.3.0/trustattic_linux_arm64.tar.gz"
-      sha256 "0016a9066793d450c9533e3a8a9796f3fcf207486cad8fea8ccde28e20c428ad"
+      url "https://github.com/trustattic/trustattic-cli/releases/download/v1.4.0/trustattic_linux_arm64.tar.gz"
+      sha256 "e99de6cadbab5885f5d1ababbdd45af49db66676d30f296ea33ff7dd6f9f9f93"
       define_method(:install) do
         bin.install "trustattic"
       end
